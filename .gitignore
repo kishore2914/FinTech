@@ -1,0 +1,139 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+*.sql/
+.*md/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code (uncomment if needed)
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Generated kernel & dill files
+**/*.dill
+**/kernel_blob.bin
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+android/.gradle/
+android/app/build/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS related
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/build/
+
+# Windows related
+windows/flutter/
+windows/runner/Debug/
+windows/runner/Release/
+windows/flutter/ephemeral/
+
+# Executables & archives
+*.apk
+*.aab
+*.ipa
+*.exe
+*.msi
+*.dll
+*.so
+*.bin
+*.zip
+*.7z
+*.rar
+
+# Font installers & packaged files
+*.dmg
+*.pkg
+*.pdb
+
+# Firebase extracted SDK files (Windows)
+**/firebase_cpp_sdk_windows_*/ 
+
+# Misc
+*.log
+*.class
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build*/
+.history
+.svn/
+.swiftpm/
+
+# IDEs
+*.iml
+.idea/
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+**/DerivedData/
+
+# Android
+android/.gradle/
+android/app/build/
+**/*.keystore
+**/*.jks
+
+# Windows
+windows/flutter/
+windows/runner/build/
+
+# Linux
+linux/flutter/
+linux/runner/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# Bundled artifacts
+*.apk
+*.aab
+*.ipa
+
+# Crash / symbolication
+app.*.symbols
+app.*.map.json
